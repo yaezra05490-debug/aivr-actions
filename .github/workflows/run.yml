@@ -42,6 +42,7 @@ jobs:
           GMAIL_RELAY_KEY_SHIMON: ${{ secrets.GMAIL_RELAY_KEY_SHIMON }}
           GMAIL_RELAY_URL_NAFTALI: ${{ secrets.GMAIL_RELAY_URL_NAFTALI }}
           GMAIL_RELAY_KEY_NAFTALI: ${{ secrets.GMAIL_RELAY_KEY_NAFTALI }}
+          NETLIFY_TOKEN_NAFTALI: ${{ secrets.NETLIFY_TOKEN_NAFTALI }}
           GEMINI_KEY: ${{ secrets.GEMINI_KEY }}
           TIMLUL_PIN: ${{ secrets.TIMLUL_PIN }}
           NETLIFY_TOKEN: ${{ secrets.NETLIFY_TOKEN }}
